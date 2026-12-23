@@ -1,5 +1,5 @@
 /* Service Worker: Network-First for HTML & encrypted data, offline fallback cache */
-const CACHE = 'pfc-pwa-20261223120541';
+const CACHE = 'pfc-pwa-20261223121859';
 const ASSETS = [
   './',
   './index.html',
