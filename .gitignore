@@ -1,0 +1,12 @@
+# 평문 금융 데이터 및 비밀번호 파일은 절대 커밋 금지
+data.json
+holdings.json
+*.raw.json
+*.plain.json
+.env
+.env.*
+.last-build-hash
+scripts/setup-first-time.command
+.DS_Store
+__pycache__/
+*.pyc
